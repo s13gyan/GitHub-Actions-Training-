@@ -8,4 +8,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Display a message
-        run: echo "Hello! First Github Actions is running"
+        run: echox "Hello! First Github Actions is running"
