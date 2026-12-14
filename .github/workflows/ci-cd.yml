@@ -7,5 +7,11 @@ jobs:
   first-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Display a message
-        run: echo "Hello! First Github Actions is running"
+      - name: Display welcome message
+        run: echo "Welcome to my CI/CD training!"
+
+      - name: Check Linux user
+        run: whoami
+
+      - name: Check current directory
+        run: pwd
